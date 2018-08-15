@@ -14,6 +14,6 @@
 
 7. [Power Heatmap](https://github.com/ualakbar/temp/wiki/7.-Power-Heatmap)
 
-8. [Code Braekdown]()
+8. [Code Breakdown](https://github.com/ualakbar/temp/wiki/8.-Code-Breakdown)
 
 9. [Screen Mirroring App]()
