@@ -18,6 +18,12 @@
 
    * [Orbizer - main page](https://github.com/ualakbar/temp/wiki/Orbizer---main-page)
 
-   * [Ground Station]()
+   * [GroundStation](https://github.com/ualakbar/temp/wiki/Ground-Station)
+
+   * [PowerHeatmap](https://github.com/ualakbar/temp/wiki/PowerHeatmap)
+
+   * [Satellite](https://github.com/ualakbar/temp/wiki/Satellite)
+  
+   * [SecondApplet](https://github.com/ualakbar/temp/wiki/SecondApplet)
 
 9. [Screen Mirroring App]()
