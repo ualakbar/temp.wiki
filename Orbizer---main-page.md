@@ -1,5 +1,3 @@
-## Functions:
-
 ### **settings()**:
 Checks the number of monitors, if there is only 1 monitor, size is set to 1000x600 pixels, else, the main window is sent to the second monitor in fullscreen mode. The display monitor  or the window size can be changed by changing the values in the following lines:
 
