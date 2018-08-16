@@ -4,7 +4,7 @@
 
 2. [Functions](https://github.com/ualakbar/temp/wiki/2.-Functions)
 
-3. [Sensors and Satellites](https://github.com/ualakbar/temp/wiki/3.-Sensors-and-Satellites)
+3. [Satellites and Sensors](https://github.com/ualakbar/temp/wiki/3.-Satellites-and-Sensors)
 
 4. [Aircrafts](https://github.com/ualakbar/temp/wiki/4.-Aircrafts)
 
